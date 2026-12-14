@@ -12,7 +12,7 @@ require (
 	github.com/multiformats/go-multihash v0.2.3
 	github.com/prometheus/client_golang v1.24.1
 	github.com/spf13/cobra v1.10.2
-	go.etcd.io/bbolt v1.5.0
+	go.etcd.io/bbolt v1.5.1
 	golang.org/x/crypto v0.57.0
 	gonum.org/v1/gonum v0.17.0
 	google.golang.org/grpc v1.86.0-dev
