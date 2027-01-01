@@ -55,7 +55,7 @@ jobs:
       # resolves to whatever patch release the runner has, so the linter has to be new
       # enough for it rather than pinned to a known-good one.
       - name: golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
           version: v2.14.0
 
