@@ -17,7 +17,7 @@ RUN CGO_ENABLED=0 go build -o /provenanced ./cmd/provenanced && \
     CGO_ENABLED=0 go build -o /pipeline-sim ./cmd/pipeline-sim && \
     CGO_ENABLED=0 go build -o /conformance-test ./cmd/conformance-test
 
-FROM alpine:3.24
+FROM alpine:3.25
 RUN apk add --no-cache ca-certificates
 COPY --from=builder /provenanced /usr/local/bin/
 COPY --from=builder /provectl /usr/local/bin/
